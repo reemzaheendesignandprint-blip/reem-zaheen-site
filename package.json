@@ -7,8 +7,7 @@
         "dev": "vite",
         "build": "tsc && vite build",
         "preview": "vite preview",
-        "tunnel:serveo": "ssh -o ExitOnForwardFailure=yes -o StrictHostKeyChecking=no -o UserKnownHostsFile=NUL -R 80:127.0.0.1:4173 serveo.net",
-        "tunnel:ngrok": "node scripts/start-ngrok.js"
+        "deploy": "npm run build"
     },
     "dependencies": {
         "@ngrok/ngrok": "^1.7.0",

@@ -19,18 +19,16 @@ npm run dev
 
 Then open the address shown in the terminal, usually `http://localhost:4173`.
 
-## Public international preview
+## Public deployment
 
-If you want the site to be reachable from anywhere, run the dev server and then start a public tunnel.
+This project is ready to deploy with GitHub Pages.
 
-```bash
-npm run dev
-npm run tunnel:serveo
-```
+1. Create a GitHub repository for the project and push this repository to it.
+2. Enable GitHub Pages for the repository in the repository settings.
+3. If this is a project page, the public URL will be `https://<username>.github.io/<repository>/`.
+4. If this is a user/organization page repository named `<username>.github.io`, the site will be available at `https://<username>.github.io/`.
 
-After the tunnel command connects, it will print a public URL like `https://<random>.serveousercontent.com` that anyone can open from any network.
-
-> Note: Serveo is a free temporary tunnel service. The public URL changes each time you start it.
+The repository already includes a GitHub Actions workflow to build and publish the `dist/` directory automatically on push.
 
 ## Build for production
 
